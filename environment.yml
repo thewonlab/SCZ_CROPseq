@@ -1,0 +1,29 @@
+name: scz-cropseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - anndata
+  - h5py
+  - ipykernel
+  - matplotlib
+  - mudata
+  - muon
+  - numpy
+  - openpyxl
+  - pandas
+  - pip
+  - scanpy
+  - scikit-learn
+  - scipy
+  - seaborn
+  - statsmodels
+  - r-base
+  - r-dplyr
+  - r-ggplot2
+  - r-gridextra
+  - r-optparse
+  - r-readxl
+  - r-seurat
+  - r-tidyr
